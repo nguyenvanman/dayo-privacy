@@ -6,71 +6,166 @@
   <title>Dayo — Privacy Policy</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       font-size: 16px;
-      line-height: 1.7;
-      color: #1a1a1a;
-      background: #fff;
-      padding: 2rem 1rem;
+      line-height: 1.75;
+      color: #111827;
+      background: #f3f4f6;
+      min-height: 100vh;
+      padding: 3rem 1rem;
     }
-    .container {
+
+    .card {
       max-width: 680px;
       margin: 0 auto;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 4px 16px rgba(0,0,0,0.06);
+      overflow: hidden;
     }
+
+    .card-header {
+      padding: 2.5rem 2.5rem 2rem;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .app-name {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #6b7280;
+      margin-bottom: 0.5rem;
+    }
+
     h1 {
       font-size: 1.75rem;
       font-weight: 700;
-      margin-bottom: 0.25rem;
-    }
-    .subtitle {
-      color: #666;
-      font-size: 0.9rem;
-      margin-bottom: 2.5rem;
-    }
-    h2 {
-      font-size: 1.1rem;
-      font-weight: 600;
-      margin-top: 2rem;
+      color: #111827;
+      letter-spacing: -0.02em;
       margin-bottom: 0.5rem;
     }
-    p { color: #333; }
-    a { color: #0066cc; }
-    footer {
-      margin-top: 3rem;
-      font-size: 0.85rem;
-      color: #888;
+
+    .meta {
+      font-size: 0.875rem;
+      color: #6b7280;
+    }
+
+    .card-body {
+      padding: 2rem 2.5rem;
+    }
+
+    .intro {
+      font-size: 0.9375rem;
+      color: #4b5563;
+      margin-bottom: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid #f3f4f6;
+    }
+
+    .section {
+      padding: 1.5rem 0;
+      border-bottom: 1px solid #f3f4f6;
+    }
+
+    .section:last-of-type {
+      border-bottom: none;
+    }
+
+    h2 {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: #111827;
+      margin-bottom: 0.5rem;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      font-size: 0.9375rem;
+      color: #4b5563;
+    }
+
+    a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .card-footer {
+      padding: 1.25rem 2.5rem;
+      background: #f9fafb;
+      border-top: 1px solid #e5e7eb;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .card-footer p {
+      font-size: 0.8125rem;
+      color: #9ca3af;
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 1rem 0.75rem; }
+      .card { border-radius: 8px; }
+      .card-header, .card-body { padding-left: 1.25rem; padding-right: 1.25rem; }
+      .card-footer { padding: 1rem 1.25rem; flex-direction: column; align-items: flex-start; }
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <h1>Privacy Policy</h1>
-    <p class="subtitle">Dayo · Effective date: May 28, 2026</p>
+  <div class="card">
+    <div class="card-header">
+      <p class="app-name">Dayo</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: May 28, 2026</p>
+    </div>
 
-    <p>Dayo is a personal daily journal app. This policy describes how the app handles your information.</p>
+    <div class="card-body">
+      <p class="intro">Dayo is a personal daily journal app. This policy describes how the app handles your information.</p>
 
-    <h2>Information We Collect</h2>
-    <p>Dayo does not collect any personal information. We do not ask for your name, email address, or any other identifying information.</p>
+      <div class="section">
+        <h2>Information We Collect</h2>
+        <p>Dayo does not collect any personal information. We do not ask for your name, email address, or any other identifying information.</p>
+      </div>
 
-    <h2>Local Storage Only</h2>
-    <p>All journal entries and app data are stored exclusively on your device. No data is transmitted to any server or third party. Dayo works entirely offline and does not require an internet connection.</p>
+      <div class="section">
+        <h2>Local Storage Only</h2>
+        <p>All journal entries and app data are stored exclusively on your device. No data is transmitted to any server or third party. Dayo works entirely offline and does not require an internet connection.</p>
+      </div>
 
-    <h2>Third-Party Services</h2>
-    <p>Dayo does not integrate any analytics, advertising, or third-party SDKs that collect or transmit data. Your journal is private and stays on your device.</p>
+      <div class="section">
+        <h2>Third-Party Services</h2>
+        <p>Dayo does not integrate any analytics, advertising, or third-party SDKs that collect or transmit data. Your journal is private and stays on your device.</p>
+      </div>
 
-    <h2>Children's Privacy</h2>
-    <p>Dayo does not knowingly collect information from anyone, including children under the age of 13. Since no data is collected at all, there is nothing to misuse.</p>
+      <div class="section">
+        <h2>Children's Privacy</h2>
+        <p>Dayo does not knowingly collect information from anyone, including children under the age of 13. Since no data is collected at all, there is nothing to misuse.</p>
+      </div>
 
-    <h2>Changes to This Policy</h2>
-    <p>If this privacy policy changes, this page will be updated with a new effective date. We encourage you to review it periodically.</p>
+      <div class="section">
+        <h2>Changes to This Policy</h2>
+        <p>If this privacy policy changes, this page will be updated with a new effective date. We encourage you to review it periodically.</p>
+      </div>
 
-    <h2>Contact</h2>
-    <p>Questions? Reach out at <a href="mailto:man.nguyen1042107@gmail.com">man.nguyen1042107@gmail.com</a>.</p>
+      <div class="section">
+        <h2>Contact</h2>
+        <p>Questions? Reach out at <a href="mailto:man.nguyen1042107@gmail.com">man.nguyen1042107@gmail.com</a>.</p>
+      </div>
+    </div>
 
-    <footer>
-      <p>Dayo · com.mnguyen.dayo · © 2026 Man Nguyen</p>
-    </footer>
+    <div class="card-footer">
+      <p>© 2026 Man Nguyen</p>
+      <p>com.mnguyen.dayo</p>
+    </div>
   </div>
 </body>
 </html>
