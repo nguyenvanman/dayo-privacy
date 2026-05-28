@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#8B7DD4"/>
+      <stop offset="50%"  stop-color="#A08ED9"/>
+      <stop offset="100%" stop-color="#5E4FB0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="1024" height="1024" rx="230" ry="230" fill="url(#bg)"/>
+
+  <!-- outer soft ring -->
+  <circle cx="512" cy="540" r="310" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)" stroke-width="8"/>
+
+  <!-- face -->
+  <circle cx="512" cy="540" r="260" fill="rgba(255,255,255,0.93)"/>
+
+  <!-- left eye -->
+  <circle cx="416" cy="496" r="38" fill="#4A3680"/>
+  <circle cx="432" cy="478" r="14" fill="white"/>
+
+  <!-- right eye -->
+  <circle cx="608" cy="496" r="38" fill="#4A3680"/>
+  <circle cx="624" cy="478" r="14" fill="white"/>
+
+  <!-- smile — moved up for balance, slightly softened -->
+  <path d="M 408 582 Q 512 660 616 582" stroke="#4A3680" stroke-width="26" fill="none" stroke-linecap="round"/>
+
+  <!-- sparkle top-right (4-point star) -->
+  <path d="M756 148 L775 220 L848 240 L775 260 L756 332 L737 260 L664 240 L737 220 Z" fill="rgba(255,255,255,0.92)"/>
+
+  <!-- sparkle top-left (smaller) -->
+  <path d="M200 196 L214 248 L266 262 L214 276 L200 328 L186 276 L134 262 L186 248 Z" fill="rgba(255,255,255,0.78)"/>
+
+  <!-- floating dots -->
+  <circle cx="868" cy="380" r="26" fill="rgba(255,255,255,0.55)"/>
+  <circle cx="140" cy="430" r="20" fill="rgba(255,255,255,0.45)"/>
+  <circle cx="840" cy="680" r="16" fill="rgba(255,255,255,0.38)"/>
+  <circle cx="180" cy="700" r="16" fill="rgba(255,255,255,0.38)"/>
+
+  <!-- tiny sparkle bottom-left -->
+  <path d="M220 680 L229 710 L260 720 L229 730 L220 760 L211 730 L180 720 L211 710 Z" fill="rgba(255,255,255,0.55)"/>
+</svg>
